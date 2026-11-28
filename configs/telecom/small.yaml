@@ -2,7 +2,7 @@
 # Every rate below is ASSUMED (no openly licensed telecom alarm log was found to calibrate
 # against); see README "Calibration".
 pack: telecom
-topology: ../graph_ws/telecom-kg/data/topology-zoo/Geant2012.graphml   # relative to the workspace (common_ws)
+topology: /Users/aaljawad/Desktop/Coding-Projects/alert-generator/telecom-synthetic-data-generator/tests/fixtures/Abilene.graphml  # relative to the workspace (common_ws)
 start: "2026-01-05T00:00:00"
 slot_hours: 6                    # each scenario gets its own 6-hour window
 repair_median_ms: 5400000        # 90 min
