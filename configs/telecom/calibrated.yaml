@@ -41,10 +41,10 @@ tickets:
   duplicate_incident_prob: 0.5
 
 scenarios:
-- {split: history, kind: single, count: 150,
+- {split: history, kind: single, count: 170,
    fault_types: {card_failure: 2, device_failure: 1, software_crash: 1, port_failure: 3, fibre_cut: 3, config_change: 1, power_loss: 9}}
-- {split: eval, kind: single, count: 200,
+- {split: eval, kind: single, count: 220,
    fault_types: {card_failure: 2, device_failure: 1, software_crash: 1, port_failure: 3, fibre_cut: 3, config_change: 1, power_loss: 9}}
-- {split: eval, kind: storm, count: 30, fault_types: {fibre_cut: 1, power_loss: 3, device_failure: 1}}
-- {split: eval, kind: overlap, count: 50,
+- {split: eval, kind: storm, count: 35, fault_types: {fibre_cut: 1, power_loss: 3, device_failure: 1}}
+- {split: eval, kind: overlap, count: 60,
    fault_types: {card_failure: 2, device_failure: 1, software_crash: 1, port_failure: 3, fibre_cut: 3, config_change: 1, power_loss: 9}}
